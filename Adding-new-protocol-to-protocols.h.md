@@ -1,5 +1,5 @@
 ## Get Started
-First, go to tasmota console and get `RFRAW 177` command output:
+First, go to tasmota console and put command `RFRAW 177` and, after some presses to remote control, get command output from console:
 ```
 09:42:56.139 MQT: tasmota/tele/rfbridge/RESULT = {"Time":"2023-07-06T09:42:56","RfRaw":{"Data":"AA B1 05 12CA 05D2 0168 02C6 23B4 481A3A3B2A3B2B2A3A3A3B2A3A3A3B2A3A3B2B2A3A3A3B2B2B2A3A3B2A3A3A3A3B2A3A3A3B2B2B2B2A 55"}}
 09:42:57.096 MQT: tasmota/tele/rfbridge/RESULT = {"Time":"2023-07-06T09:42:57","RfRaw":{"Data":"AA B1 05 12CA 05D2 0168 02D0 23AA 481A3A3B2A3B2B2A3A3A3B2A3A3A3B2A3A3B2B2A3A3A3B2B2B2A3A3B2A3A3A3A3B2A3A3A3B2B2B2B2A 55"}}
