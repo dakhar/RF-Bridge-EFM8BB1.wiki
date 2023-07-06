@@ -34,7 +34,7 @@ P1 KEY (battery outlet)
 |`AA`|Start marker|
 |`B1`|Sniffer mode|
 |`05`|Different buckets count|
-|`12A2 05FA 0140 02F8 2260`|Five buckets lengths in HEX|
+|`12A2 05FA 0140 02F8 2260`|Five lengths of buckets in HEX|
 |`481A3 ... B2A3A`|Payload|
 
 ## Buckets time length
